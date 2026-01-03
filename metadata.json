@@ -1,0 +1,7 @@
+{
+  "name": "SmartSplit.ai",
+  "description": "A smart split-screen bill splitting app. Upload a receipt and use natural language commands to assign items and calculate proportional shares including tax and tip.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
